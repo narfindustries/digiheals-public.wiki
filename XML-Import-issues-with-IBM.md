@@ -13,7 +13,7 @@ On modifying the div tag to one of the two, we were able to import the file into
 2. `<div xmlns="http://www.w3.org/1999/xhtml">`
 
 This was observed only in IBM and not in Blaze, Hapi, or IRIS. This is an interoperability issue. 
-But to integrate into the FHIR-garden, the <div> tag will be manipulated in ibm_client.py to handle the above issue. 
+But to integrate into the FHIR-garden, the div tag will be manipulated in ibm_client.py to handle the above issue. 
 
 [hapi_output.txt](https://github.com/user-attachments/files/17721760/hapi_output.txt) 
 [blaze_output.txt](https://github.com/user-attachments/files/17721765/blaze_output.txt)
