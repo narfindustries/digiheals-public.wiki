@@ -15,5 +15,6 @@ On modifying the div tag to one of the two, we were able to import the file into
 This was observed only in IBM and not in Blaze, Hapi, or IRIS. This is an interoperability issue. 
 But to integrate into the FHIR-garden, the div tag will be manipulated in ibm_client.py to handle the above issue. 
 
+See the differences in the output from the following two servers - 
 [hapi_output.txt](https://github.com/user-attachments/files/17721760/hapi_output.txt) 
 [blaze_output.txt](https://github.com/user-attachments/files/17721765/blaze_output.txt)
