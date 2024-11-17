@@ -7,5 +7,7 @@ However, there is a difference in how the collection and transaction resource ty
 To check if a server can resolve logical references, head over to the server's capability statement reference policy to see if the flag to resolve is it. If it is, the server should be able to accept files with logical references. 
 
 https://fhir-drills.github.io/bundle.html
+
 https://github.com/synthetichealth/synthea/issues/926
+
 https://hl7.org/fhir/STU3/http.html#other-bundles
